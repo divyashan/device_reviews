@@ -1,0 +1,6 @@
+openai
+requests
+biopython
+python-dotenv
+pandas
+pdfminer.six

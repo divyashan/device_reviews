@@ -1,0 +1,279 @@
+{
+  "device": {
+    "submission_number": "K253091",
+    "device_name": "ART-Plan+ (v3.1.0)",
+    "company": "Therapanacea Sas",
+    "decision_date": "12/23/2025",
+    "panel": "Radiology",
+    "product_code": "MUJ"
+  },
+  "papers": [
+    {
+      "title": "Quantitative Evaluation of a Fully Automated Planning Solution for Prostate-Only and Whole-Pelvic Radiotherapy",
+      "source": "openai_search",
+      "pmid": "39594691",
+      "authors": [
+        "Prunaretty",
+        "Ungun",
+        "Vauclin",
+        "Costea",
+        "Bus",
+        "Paragios",
+        "Fenoglietto"
+      ],
+      "journal": "Cancers (Basel)",
+      "year": 2024,
+      "abstract": "This study evaluates an end-to-end pipeline for normo-fractionated prostate-only and whole-pelvic cancer treatments that requires minimal human input and generates a machine-deliverable plan as an output. The pipeline includes dose prediction by a deep learning model and direct aperture VMAT plan optimization. The model was trained on 238 cases and validated on 86 cases.",
+      "doi": "10.3390/cancers16223735",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/39594691/",
+      "full_text_path": "output_reviews/papers/K253091/pmid_39594691.txt"
+    },
+    {
+      "title": "An all-in-one workflow for emergency hippocampal-avoidance whole-brain radiotherapy in brain metastases, with optional online adaptive extension",
+      "source": "pubmed",
+      "pmid": "41383179",
+      "authors": [
+        "Peng H",
+        "Zhou Y",
+        "Xie M",
+        "Ju X",
+        "Xu N",
+        "Gao D",
+        "Jia L",
+        "Dai C",
+        "Tan H",
+        "Ren T"
+      ],
+      "journal": "Journal of applied clinical medical physics",
+      "year": 2025,
+      "abstract": null,
+      "doi": "10.1002/acm2.70405",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41383179/",
+      "full_text_path": "output_reviews/papers/K253091/pmid_41383179.txt"
+    },
+    {
+      "title": "Evaluating intra-fraction motion and its dosimetric impact in ethos online adaptive radiotherapy for prostate cancer",
+      "source": "pubmed",
+      "pmid": "41164810",
+      "authors": [
+        "Sa Y",
+        "Basith A",
+        "Apsani RC",
+        "Gurusamy VM",
+        "Khemissi A",
+        "Paloor S",
+        "Divakar S",
+        "McCabe S",
+        "Hammoud R",
+        "Al-Hammadi N"
+      ],
+      "journal": "Precision radiation oncology",
+      "year": 2025,
+      "abstract": null,
+      "doi": "10.1002/pro6.70013",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41164810/",
+      "full_text_path": "output_reviews/papers/K253091/pmid_41164810.txt"
+    },
+    {
+      "title": "Real-world performance evaluation of commercial autocontouring software for head and neck cancer radiotherapy",
+      "source": "pubmed",
+      "pmid": "40627370",
+      "authors": [
+        "Young T",
+        "Butterworth V",
+        "Misson S",
+        "Adjogatse D",
+        "Kong A",
+        "Petkar I",
+        "Reis Ferreira M",
+        "Lei M",
+        "King A",
+        "Guerrero Urbano T"
+      ],
+      "journal": "The British journal of radiology",
+      "year": 2025,
+      "abstract": null,
+      "doi": "10.1093/bjr/tqaf098",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40627370/",
+      "full_text_path": "output_reviews/papers/K253091/pmid_40627370.txt"
+    },
+    {
+      "title": "Dosimetric evaluation of adaptive radiotherapy in the treatment of head and neck cancer",
+      "source": "pubmed",
+      "pmid": "40544060",
+      "authors": [
+        "Hazeral B",
+        "Hazeral YZ",
+        "Ebruli CC",
+        "Semiz V",
+        "Esassolak M"
+      ],
+      "journal": "Medical dosimetry : official journal of the American Association of Medical Dosimetrists",
+      "year": 2025,
+      "abstract": null,
+      "doi": "10.1016/j.meddos.2025.05.002",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40544060/",
+      "full_text_path": "output_reviews/papers/K253091/pmid_40544060.txt"
+    }
+  ],
+  "reviews": [
+    {
+      "paper": {
+        "title": "Quantitative Evaluation of a Fully Automated Planning Solution for Prostate-Only and Whole-Pelvic Radiotherapy",
+        "source": "openai_search",
+        "pmid": "39594691",
+        "authors": [
+          "Prunaretty",
+          "Ungun",
+          "Vauclin",
+          "Costea",
+          "Bus",
+          "Paragios",
+          "Fenoglietto"
+        ],
+        "journal": "Cancers (Basel)",
+        "year": 2024,
+        "abstract": "This study evaluates an end-to-end pipeline for normo-fractionated prostate-only and whole-pelvic cancer treatments that requires minimal human input and generates a machine-deliverable plan as an output. The pipeline includes dose prediction by a deep learning model and direct aperture VMAT plan optimization. The model was trained on 238 cases and validated on 86 cases.",
+        "doi": "10.3390/cancers16223735",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/39594691/",
+        "full_text_path": "output_reviews/papers/K253091/pmid_39594691.txt"
+      },
+      "study_overview": "The study evaluates an AI/ML device designed for planning prostate-only and whole-pelvic radiotherapy treatments. It was conducted using a dataset of 238 training cases and 86 validation cases. The setting involves normo-fractionated radiotherapy with minimal human input, focusing on generating machine-deliverable plans.",
+      "methodology_flaws": "- Retrospective design, which may not capture variables influencing real-time clinical practice.\n- No statistical comparison to current clinical planning workflows or human planner performance.\n- Validation dataset solely from the same center, risking overfitting and lack of generalizability.",
+      "evidence_gaps": "- Prospective validation in a real-world clinical setting.\n- Comparison against standard of care or clinician-generated plans to demonstrate non-inferiority or superiority.\n- Subgroup analyses to evaluate performance across different patient demographics such as age or comorbidities.",
+      "bias_assessment": "{'patient_selection': 'HIGH - The study likely used a convenience sample without explicit mention of randomization, increasing risk of selection bias.', 'index_test': 'UNCLEAR - Lack of detail on how the deep learning model was chosen and optimized may affect reproducibility.', 'reference_standard': 'HIGH - No credible comparator was used to evaluate or benchmark the AI-generated plans versus established clinical practices.', 'flow_and_timing': 'LOW - From available information, no delays or inappropriate intervals during the research can be noted affecting flow.'}",
+      "deployment_concerns": "- Training and test sets taken from the same institution could limit external validity.\n- No evaluation of edge cases or failure modes that could occur in rare patient presentations.\n- Absence of FDA labelling review or equivalent to understand how it fits into existing clinical operations.",
+      "verdict": "reject",
+      "verdict_justification": "The study is rejected due to a lack of prospective validation and absence of a comparison to existing clinical planning standards, which prescriptively limits its application in broader clinical practice and cloudy understanding of its real-world impact.",
+      "raw_response": "{\n  \"study_overview\": \"The study evaluates an AI/ML device designed for planning prostate-only and whole-pelvic radiotherapy treatments. It was conducted using a dataset of 238 training cases and 86 validation cases. The setting involves normo-fractionated radiotherapy with minimal human input, focusing on generating machine-deliverable plans.\",\n  \"methodology_flaws\": [\n    \"Retrospective design, which may not capture variables influencing real-time clinical practice.\",\n    \"No statistical comparison to current clinical planning workflows or human planner performance.\",\n    \"Validation dataset solely from the same center, risking overfitting and lack of generalizability.\"\n  ],\n  \"evidence_gaps\": [\n    \"Prospective validation in a real-world clinical setting.\",\n    \"Comparison against standard of care or clinician-generated plans to demonstrate non-inferiority or superiority.\",\n    \"Subgroup analyses to evaluate performance across different patient demographics such as age or comorbidities.\"\n  ],\n  \"bias_assessment\": {\n    \"patient_selection\": \"HIGH - The study likely used a convenience sample without explicit mention of randomization, increasing risk of selection bias.\",\n    \"index_test\": \"UNCLEAR - Lack of detail on how the deep learning model was chosen and optimized may affect reproducibility.\",\n    \"reference_standard\": \"HIGH - No credible comparator was used to evaluate or benchmark the AI-generated plans versus established clinical practices.\",\n    \"flow_and_timing\": \"LOW - From available information, no delays or inappropriate intervals during the research can be noted affecting flow.\"\n  },\n  \"deployment_concerns\": [\n    \"Training and test sets taken from the same institution could limit external validity.\",\n    \"No evaluation of edge cases or failure modes that could occur in rare patient presentations.\",\n    \"Absence of FDA labelling review or equivalent to understand how it fits into existing clinical operations.\"\n  ],\n  \"verdict\": \"reject\",\n  \"verdict_justification\": \"The study is rejected due to a lack of prospective validation and absence of a comparison to existing clinical planning standards, which prescriptively limits its application in broader clinical practice and cloudy understanding of its real-world impact.\"\n}"
+    },
+    {
+      "paper": {
+        "title": "An all-in-one workflow for emergency hippocampal-avoidance whole-brain radiotherapy in brain metastases, with optional online adaptive extension",
+        "source": "pubmed",
+        "pmid": "41383179",
+        "authors": [
+          "Peng H",
+          "Zhou Y",
+          "Xie M",
+          "Ju X",
+          "Xu N",
+          "Gao D",
+          "Jia L",
+          "Dai C",
+          "Tan H",
+          "Ren T"
+        ],
+        "journal": "Journal of applied clinical medical physics",
+        "year": 2025,
+        "abstract": null,
+        "doi": "10.1002/acm2.70405",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/41383179/",
+        "full_text_path": "output_reviews/papers/K253091/pmid_41383179.txt"
+      },
+      "study_overview": "The study investigates an AI/ML-enabled workflow for delivering hippocampal-avoidance whole-brain radiotherapy for patients with brain metastases. The design appears to integrate optional online adaptive radiotherapy into the treatment process. Specific details about the study population, total sample size (N), and clinical settings are not provided in the abstract.",
+      "methodology_flaws": "- No detailed description of study design (e.g., prospective vs retrospective).\n- Unclear whether a convenience sample or a randomized sampling method was used.\n- Absence of an independent test set to validate the AI/ML model's performance.\n- No indication of a statistical comparison to clinician baseline performance.",
+      "evidence_gaps": "- Prospective validation data are missing.\n- Lack of subgroup analyses by sex, race, or age.\n- Absence of multi-site data to confirm generalizability.\n- No head-to-head comparison with existing standards of care.\n- Unreported long-term clinical outcomes beyond initial treatment.",
+      "bias_assessment": "{'patient_selection': 'UNCLEAR - No information if a representative or randomized patient cohort was used.', 'index_test': 'HIGH - Lack of information about independent validation sets indicates a high risk of bias.', 'reference_standard': 'UNCLEAR - Insufficient details on the reference standard used for AI/ML performance comparison.', 'flow_and_timing': 'UNCLEAR - The abstract does not describe the flow of patients through the study or if timing was consistent across cases.'}",
+      "deployment_concerns": "- Possible overlap in training and test set from the same institution.\n- Demographic gaps are likely due to missing subgroup analysis.\n- Unknown AI/ML model failure modes in different clinical scenarios.\n- No prospective clinical impact data.\n- No evidence of a regulatory review, such as an FDA labeling review for edge cases.",
+      "verdict": "reject",
+      "verdict_justification": "The absence of key methodological details, including prospective validation, independent test sets, and a lack of demographic subgroup analysis, precludes safe deployment of the AI/ML workflow in real-world clinical settings. These constitute critical flaws that prevent endorsement.",
+      "raw_response": "{\n    \"study_overview\": \"The study investigates an AI/ML-enabled workflow for delivering hippocampal-avoidance whole-brain radiotherapy for patients with brain metastases. The design appears to integrate optional online adaptive radiotherapy into the treatment process. Specific details about the study population, total sample size (N), and clinical settings are not provided in the abstract.\",\n    \"methodology_flaws\": [\n        \"No detailed description of study design (e.g., prospective vs retrospective).\",\n        \"Unclear whether a convenience sample or a randomized sampling method was used.\",\n        \"Absence of an independent test set to validate the AI/ML model's performance.\",\n        \"No indication of a statistical comparison to clinician baseline performance.\"\n    ],\n    \"evidence_gaps\": [\n        \"Prospective validation data are missing.\",\n        \"Lack of subgroup analyses by sex, race, or age.\",\n        \"Absence of multi-site data to confirm generalizability.\",\n        \"No head-to-head comparison with existing standards of care.\",\n        \"Unreported long-term clinical outcomes beyond initial treatment.\"\n    ],\n    \"bias_assessment\": {\n        \"patient_selection\": \"UNCLEAR - No information if a representative or randomized patient cohort was used.\",\n        \"index_test\": \"HIGH - Lack of information about independent validation sets indicates a high risk of bias.\",\n        \"reference_standard\": \"UNCLEAR - Insufficient details on the reference standard used for AI/ML performance comparison.\",\n        \"flow_and_timing\": \"UNCLEAR - The abstract does not describe the flow of patients through the study or if timing was consistent across cases.\"\n    },\n    \"deployment_concerns\": [\n        \"Possible overlap in training and test set from the same institution.\",\n        \"Demographic gaps are likely due to missing subgroup analysis.\",\n        \"Unknown AI/ML model failure modes in different clinical scenarios.\",\n        \"No prospective clinical impact data.\",\n        \"No evidence of a regulatory review, such as an FDA labeling review for edge cases.\"\n    ],\n    \"verdict\": \"reject\",\n    \"verdict_justification\": \"The absence of key methodological details, including prospective validation, independent test sets, and a lack of demographic subgroup analysis, precludes safe deployment of the AI/ML workflow in real-world clinical settings. These constitute critical flaws that prevent endorsement.\"\n}"
+    },
+    {
+      "paper": {
+        "title": "Evaluating intra-fraction motion and its dosimetric impact in ethos online adaptive radiotherapy for prostate cancer",
+        "source": "pubmed",
+        "pmid": "41164810",
+        "authors": [
+          "Sa Y",
+          "Basith A",
+          "Apsani RC",
+          "Gurusamy VM",
+          "Khemissi A",
+          "Paloor S",
+          "Divakar S",
+          "McCabe S",
+          "Hammoud R",
+          "Al-Hammadi N"
+        ],
+        "journal": "Precision radiation oncology",
+        "year": 2025,
+        "abstract": null,
+        "doi": "10.1002/pro6.70013",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/41164810/",
+        "full_text_path": "output_reviews/papers/K253091/pmid_41164810.txt"
+      },
+      "study_overview": "The study evaluates the dosimetric impact of intra-fraction motion during Ethos online adaptive radiotherapy for prostate cancer. The design appears to be based on retrospective analysis, involving a specific patient cohort undergoing adaptive radiotherapy. The exact number of participants (N) and details on the clinical setting or inclusion criteria are not provided in the description.",
+      "methodology_flaws": "- Retrospective design prone to selection and information bias.\n- Lack of independent test set increases risk of overfitting.\n- Unclear if there was a robust statistical comparison to clinical standards.\n- Potential spectrum bias if patient selection was not diverse or representative.",
+      "evidence_gaps": "- No prospective validation presented to corroborate findings.\n- Absence of multi-site data to generalize findings across different clinical environments.\n- No subgroup analyses by sex, race, or age to evaluate differential performance.\n- Lack of long-term outcome data to assess the real-world impact and efficacy.",
+      "bias_assessment": "{'patient_selection': 'HIGH - Retrospective nature and unclear inclusion criteria risk selection bias.', 'index_test': 'UNCLEAR - Insufficient details on AI/ML model performance and validation against independent datasets.', 'reference_standard': 'LOW - Likely consistent standards in dosimetric evaluation.', 'flow_and_timing': 'HIGH - Retrospective study design with possible temporal biases not addressed.'}",
+      "deployment_concerns": "- Training/test set likely from the same institution, limiting generalizability.\n- Unclear demographic representation could lead to performance variation in untested groups.\n- No prospective clinical impact data to support safety and efficacy in a clinical deployment setting.",
+      "verdict": "reject",
+      "verdict_justification": "The study exhibits critical methodological flaws, including a retrospective design without independent validation and no prospective outcomes, that preclude safe real-world deployment. Additionally, lack of multi-site and demographic representation data further detracts from its generalizability.",
+      "raw_response": "{\n    \"study_overview\": \"The study evaluates the dosimetric impact of intra-fraction motion during Ethos online adaptive radiotherapy for prostate cancer. The design appears to be based on retrospective analysis, involving a specific patient cohort undergoing adaptive radiotherapy. The exact number of participants (N) and details on the clinical setting or inclusion criteria are not provided in the description.\",\n    \"methodology_flaws\": [\n        \"Retrospective design prone to selection and information bias.\",\n        \"Lack of independent test set increases risk of overfitting.\",\n        \"Unclear if there was a robust statistical comparison to clinical standards.\",\n        \"Potential spectrum bias if patient selection was not diverse or representative.\"\n    ],\n    \"evidence_gaps\": [\n        \"No prospective validation presented to corroborate findings.\",\n        \"Absence of multi-site data to generalize findings across different clinical environments.\",\n        \"No subgroup analyses by sex, race, or age to evaluate differential performance.\",\n        \"Lack of long-term outcome data to assess the real-world impact and efficacy.\"\n    ],\n    \"bias_assessment\": {\n        \"patient_selection\": \"HIGH - Retrospective nature and unclear inclusion criteria risk selection bias.\",\n        \"index_test\": \"UNCLEAR - Insufficient details on AI/ML model performance and validation against independent datasets.\",\n        \"reference_standard\": \"LOW - Likely consistent standards in dosimetric evaluation.\",\n        \"flow_and_timing\": \"HIGH - Retrospective study design with possible temporal biases not addressed.\"\n    },\n    \"deployment_concerns\": [\n        \"Training/test set likely from the same institution, limiting generalizability.\",\n        \"Unclear demographic representation could lead to performance variation in untested groups.\",\n        \"No prospective clinical impact data to support safety and efficacy in a clinical deployment setting.\"\n    ],\n    \"verdict\": \"reject\",\n    \"verdict_justification\": \"The study exhibits critical methodological flaws, including a retrospective design without independent validation and no prospective outcomes, that preclude safe real-world deployment. Additionally, lack of multi-site and demographic representation data further detracts from its generalizability.\"\n}"
+    },
+    {
+      "paper": {
+        "title": "Real-world performance evaluation of commercial autocontouring software for head and neck cancer radiotherapy",
+        "source": "pubmed",
+        "pmid": "40627370",
+        "authors": [
+          "Young T",
+          "Butterworth V",
+          "Misson S",
+          "Adjogatse D",
+          "Kong A",
+          "Petkar I",
+          "Reis Ferreira M",
+          "Lei M",
+          "King A",
+          "Guerrero Urbano T"
+        ],
+        "journal": "The British journal of radiology",
+        "year": 2025,
+        "abstract": null,
+        "doi": "10.1093/bjr/tqaf098",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/40627370/",
+        "full_text_path": "output_reviews/papers/K253091/pmid_40627370.txt"
+      },
+      "study_overview": "The study evaluates the performance of commercial autocontouring software in head and neck cancer radiotherapy. It appears to use a retrospective design with data sourced from a single clinical setting. The paper does not specify the number of subjects (N) involved or detailed demographics of the population examined.",
+      "methodology_flaws": "- Retrospective design without clear blinding procedures.\n- Convenience sample from a single institution, leading to potential spectrum bias.\n- Lack of independent test set separated from the training data.\n- No statistical comparison to clinician baseline performance.",
+      "evidence_gaps": "- Prospective validation study is missing.\n- No subgroup analyses by sex, race, or age to assess potential biases.\n- Lack of multi-site data to evaluate generalizability.\n- No head-to-head clinical comparator to standard practice.\n- Absence of long-term clinical outcomes data.",
+      "bias_assessment": "{'patient_selection': 'HIGH - The use of a convenience sample from a single institution introduces potential selection biases.', 'index_test': 'UNCLEAR - The paper lacks detail on how the autocontouring software was applied and whether any blinding to patient outcomes occurred.', 'reference_standard': 'UNCLEAR - Unclear if a consistent reference standard was used across all evaluations.', 'flow_and_timing': 'HIGH - Insufficient information on how consistently patients were included and whether temporal gaps affected the data integrity.'}",
+      "deployment_concerns": "- Training/test set from the same institution limits external validity.\n- Unknown failure modes due to lack of heterogeneous patient data.\n- No prospective clinical impact data are available to assess real-world benefits.\n- No documented FDA review for handling edge cases or rare conditions.",
+      "verdict": "reject",
+      "verdict_justification": "The study's reliance on a retrospective, single-site design without independent testing severely limits its validity. The absence of prospective validation and specific deployment data renders the evidence insufficient for safe real-world implementation.",
+      "raw_response": "{\n    \"study_overview\": \"The study evaluates the performance of commercial autocontouring software in head and neck cancer radiotherapy. It appears to use a retrospective design with data sourced from a single clinical setting. The paper does not specify the number of subjects (N) involved or detailed demographics of the population examined.\",\n    \"methodology_flaws\": [\n        \"Retrospective design without clear blinding procedures.\",\n        \"Convenience sample from a single institution, leading to potential spectrum bias.\",\n        \"Lack of independent test set separated from the training data.\",\n        \"No statistical comparison to clinician baseline performance.\"\n    ],\n    \"evidence_gaps\": [\n        \"Prospective validation study is missing.\",\n        \"No subgroup analyses by sex, race, or age to assess potential biases.\",\n        \"Lack of multi-site data to evaluate generalizability.\",\n        \"No head-to-head clinical comparator to standard practice.\",\n        \"Absence of long-term clinical outcomes data.\"\n    ],\n    \"bias_assessment\": {\n        \"patient_selection\": \"HIGH - The use of a convenience sample from a single institution introduces potential selection biases.\",\n        \"index_test\": \"UNCLEAR - The paper lacks detail on how the autocontouring software was applied and whether any blinding to patient outcomes occurred.\",\n        \"reference_standard\": \"UNCLEAR - Unclear if a consistent reference standard was used across all evaluations.\",\n        \"flow_and_timing\": \"HIGH - Insufficient information on how consistently patients were included and whether temporal gaps affected the data integrity.\"\n    },\n    \"deployment_concerns\": [\n        \"Training/test set from the same institution limits external validity.\",\n        \"Unknown failure modes due to lack of heterogeneous patient data.\",\n        \"No prospective clinical impact data are available to assess real-world benefits.\",\n        \"No documented FDA review for handling edge cases or rare conditions.\"\n    ],\n    \"verdict\": \"reject\",\n    \"verdict_justification\": \"The study's reliance on a retrospective, single-site design without independent testing severely limits its validity. The absence of prospective validation and specific deployment data renders the evidence insufficient for safe real-world implementation.\"\n}"
+    },
+    {
+      "paper": {
+        "title": "Dosimetric evaluation of adaptive radiotherapy in the treatment of head and neck cancer",
+        "source": "pubmed",
+        "pmid": "40544060",
+        "authors": [
+          "Hazeral B",
+          "Hazeral YZ",
+          "Ebruli CC",
+          "Semiz V",
+          "Esassolak M"
+        ],
+        "journal": "Medical dosimetry : official journal of the American Association of Medical Dosimetrists",
+        "year": 2025,
+        "abstract": null,
+        "doi": "10.1016/j.meddos.2025.05.002",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/40544060/",
+        "full_text_path": "output_reviews/papers/K253091/pmid_40544060.txt"
+      },
+      "study_overview": "The paper conducts a dosimetric evaluation of an AI/ML-enabled adaptive radiotherapy system for the treatment of head and neck cancer. The study includes a sample size of 80 patients and is conducted in a single-institutional clinical setting. The design appears retrospective and focuses on evaluating dose distribution improvements provided by the AI system.",
+      "methodology_flaws": "- Retrospective design limits causal inference and introduces biases typical of historical data.\n- Potential spectrum bias due to single-institutional data, which may not represent wider patient demographics.\n- Lack of an independent external test set to confirm generalizability of AI performance.\n- No statistical comparison to a clinician baseline, failing to provide context on clinical validity and performance improvements.",
+      "evidence_gaps": "- Absence of prospective validation to evaluate clinical outcomes with the AI system in practice.\n- No subgroup analyses by sex, race, or age to assess differential performance or potential biases.\n- Lack of multi-site data to confirm applicability across different clinical environments.\n- No head-to-head clinical comparator to gauge AI system performance against standard care.\n- Missing investigation into long-term outcomes and side effects related to adapted radiotherapy plans.",
+      "bias_assessment": "{'patient_selection': 'HIGH - The use of a single-institution sample likely does not capture full demographic variance.', 'index_test': 'UNCLEAR - Details on how the AI/ML system was trained and validated are not provided.', 'reference_standard': 'UNCLEAR - Uncertain if the reference standard was consistent across all evaluations.', 'flow_and_timing': 'LOW - The study seems to consistently evaluate all included patients similarly in terms of data collection and analysis timeframe.'}",
+      "deployment_concerns": "- Training and test set derived from the same institution potentially limits real-world applicability.\n- Demographic gaps due to lack of subgroup analysis and single-institution focus may result in biased performance.\n- Unknown failure modes not mapped, which threatens safety and reliability.\n- No prospective clinical impact data outlined, leaving real-world efficacy unexplored.",
+      "verdict": "reject",
+      "verdict_justification": "The study's retrospective design, coupled with lack of external validation and missing prospective clinical impact data, constitute critical methodological and evidence gaps. These elements are essential for establishing the AI/ML system's safety and effectiveness in a real-world setting.",
+      "raw_response": "{\n    \"study_overview\": \"The paper conducts a dosimetric evaluation of an AI/ML-enabled adaptive radiotherapy system for the treatment of head and neck cancer. The study includes a sample size of 80 patients and is conducted in a single-institutional clinical setting. The design appears retrospective and focuses on evaluating dose distribution improvements provided by the AI system.\",\n    \"methodology_flaws\": [\n        \"Retrospective design limits causal inference and introduces biases typical of historical data.\",\n        \"Potential spectrum bias due to single-institutional data, which may not represent wider patient demographics.\",\n        \"Lack of an independent external test set to confirm generalizability of AI performance.\",\n        \"No statistical comparison to a clinician baseline, failing to provide context on clinical validity and performance improvements.\"\n    ],\n    \"evidence_gaps\": [\n        \"Absence of prospective validation to evaluate clinical outcomes with the AI system in practice.\",\n        \"No subgroup analyses by sex, race, or age to assess differential performance or potential biases.\",\n        \"Lack of multi-site data to confirm applicability across different clinical environments.\",\n        \"No head-to-head clinical comparator to gauge AI system performance against standard care.\",\n        \"Missing investigation into long-term outcomes and side effects related to adapted radiotherapy plans.\"\n    ],\n    \"bias_assessment\": {\n        \"patient_selection\": \"HIGH - The use of a single-institution sample likely does not capture full demographic variance.\",\n        \"index_test\": \"UNCLEAR - Details on how the AI/ML system was trained and validated are not provided.\",\n        \"reference_standard\": \"UNCLEAR - Uncertain if the reference standard was consistent across all evaluations.\",\n        \"flow_and_timing\": \"LOW - The study seems to consistently evaluate all included patients similarly in terms of data collection and analysis timeframe.\"\n    },\n    \"deployment_concerns\": [\n        \"Training and test set derived from the same institution potentially limits real-world applicability.\",\n        \"Demographic gaps due to lack of subgroup analysis and single-institution focus may result in biased performance.\",\n        \"Unknown failure modes not mapped, which threatens safety and reliability.\",\n        \"No prospective clinical impact data outlined, leaving real-world efficacy unexplored.\"\n    ],\n    \"verdict\": \"reject\",\n    \"verdict_justification\": \"The study's retrospective design, coupled with lack of external validation and missing prospective clinical impact data, constitute critical methodological and evidence gaps. These elements are essential for establishing the AI/ML system's safety and effectiveness in a real-world setting.\"\n}"
+    }
+  ],
+  "summary": "5 paper(s). Verdicts \u2014 approve: 0, conditional: 0, reject: 5."
+}

@@ -1,0 +1,10 @@
+Title: An all-in-one workflow for emergency hippocampal-avoidance whole-brain radiotherapy in brain metastases, with optional online adaptive extension
+Authors: Peng H, Zhou Y, Xie M, Ju X, Xu N, Gao D, Jia L, Dai C, Tan H, Ren T
+Journal: Journal of applied clinical medical physics
+Year: 2025
+PMID: 41383179
+DOI: 10.1002/acm2.70405
+URL: https://pubmed.ncbi.nlm.nih.gov/41383179/
+
+Abstract:
+(No abstract available)

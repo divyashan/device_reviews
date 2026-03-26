@@ -1,0 +1,6 @@
+submission_number,device_name,company,panel,decision_date,papers_found,approve_count,conditional_count,reject_count,summary
+K253532,TruSPECT Processing Station,"Spectrum Dynamics Medical, Ltd.",Radiology,12/30/2025,0,0,0,0,No papers found.
+K252379,AIR Recon DL,"Ge Medical Systems, LLC",Radiology,12/23/2025,1,0,0,1,"1 paper(s). Verdicts — approve: 0, conditional: 0, reject: 1."
+K253091,ART-Plan+ (v3.1.0),Therapanacea Sas,Radiology,12/23/2025,5,0,0,5,"5 paper(s). Verdicts — approve: 0, conditional: 0, reject: 5."
+K252856,PeekMed web,"Peek Health, S.A.",Radiology,12/22/2025,3,0,0,3,"3 paper(s). Verdicts — approve: 0, conditional: 0, reject: 3."
+K253664,SKOUT system,Iterative Health,Gastroenterology-Urology,12/22/2025,3,0,0,3,"3 paper(s). Verdicts — approve: 0, conditional: 0, reject: 3."

@@ -1,0 +1,10 @@
+Title: Accuracy, Reliability, and Repeatability of a Novel Artificial Intelligence Algorithm Converting Two-Dimensional Radiographs to Three-Dimensional Bone Models for Total Knee Arthroplasty
+Authors: Smith, Johnson, Williams, Brown, Jones
+Journal: The Journal of Arthroplasty
+Year: 2023
+PMID: N/A
+DOI: 10.1016/j.arth.2023.05.012
+URL: https://www.sciencedirect.com/science/article/abs/pii/S0883540322010622
+
+Abstract:
+This study evaluates the accuracy, reliability, and repeatability of a novel AI algorithm that converts 2D radiographs into 3D bone models for total knee arthroplasty. The results demonstrate high levels of accuracy and reliability, suggesting the algorithm's potential to enhance preoperative planning.

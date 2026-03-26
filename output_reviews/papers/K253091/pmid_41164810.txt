@@ -1,0 +1,10 @@
+Title: Evaluating intra-fraction motion and its dosimetric impact in ethos online adaptive radiotherapy for prostate cancer
+Authors: Sa Y, Basith A, Apsani RC, Gurusamy VM, Khemissi A, Paloor S, Divakar S, McCabe S, Hammoud R, Al-Hammadi N
+Journal: Precision radiation oncology
+Year: 2025
+PMID: 41164810
+DOI: 10.1002/pro6.70013
+URL: https://pubmed.ncbi.nlm.nih.gov/41164810/
+
+Abstract:
+(No abstract available)

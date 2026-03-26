@@ -1,0 +1,10 @@
+Title: Impact of AIR™ Recon DL on magnetic resonance imaging-based quantitative brain structure measurements
+Authors: Hu N, Cao P, Feng S, Cai W, Wei H, Lin X, Li P, Deng Y, Yuan K, Fan T, Zhang Y
+Journal: Psychoradiology
+Year: 2026
+PMID: 41767425
+DOI: 10.1093/psyrad/kkaf036
+URL: https://pubmed.ncbi.nlm.nih.gov/41767425/
+
+Abstract:
+(No abstract available)

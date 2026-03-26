@@ -1,0 +1,165 @@
+{
+  "device": {
+    "submission_number": "K253664",
+    "device_name": "SKOUT system",
+    "company": "Iterative Health",
+    "decision_date": "12/22/2025",
+    "panel": "Gastroenterology-Urology",
+    "product_code": "QNP"
+  },
+  "papers": [
+    {
+      "title": "Computer-assisted detection of colorectal polyps: a narrative review of clinical utility, ongoing limitations, and opportunities for advancement",
+      "source": "pubmed",
+      "pmid": "41675323",
+      "authors": [
+        "D'Aquila ML",
+        "Linhares SM",
+        "Schultz KS",
+        "Hughes ML",
+        "Mongiu AK"
+      ],
+      "journal": "Translational gastroenterology and hepatology",
+      "year": 2026,
+      "abstract": null,
+      "doi": "10.21037/tgh-25-116",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41675323/",
+      "full_text_path": "output_reviews/papers/K253664/pmid_41675323.txt"
+    },
+    {
+      "title": "Endoscopist-Level and Procedure-Level Factors Associated With Increased Adenoma Detection With the Use of a Computer-Aided Detection Device",
+      "source": "company_website",
+      "pmid": null,
+      "authors": [
+        "Shaukat",
+        "Lichtenstein",
+        "Chung",
+        "Wang",
+        "Colucci",
+        "Navajas",
+        "Baxi",
+        "Brugge"
+      ],
+      "journal": "The American Journal of Gastroenterology",
+      "year": 2023,
+      "abstract": null,
+      "doi": "10.14309/ajg.0000000000002345",
+      "url": "https://journals.lww.com/ajg/abstract/2023/10000/endoscopist_level_and_procedure_level_factors.35.aspx",
+      "full_text_path": "output_reviews/papers/K253664/doi_10_14309_ajg_0000000000002345.txt"
+    },
+    {
+      "title": "Adenoma Prevalence With the Use of a Computer-Aided Detection Device (CADe) by Patient Demographics",
+      "source": "company_website",
+      "pmid": null,
+      "authors": [
+        "Coban",
+        "Shaukat",
+        "Lichtenstein",
+        "Wang",
+        "Colucci",
+        "Navajas",
+        "Baxi",
+        "Brugge"
+      ],
+      "journal": "The American Journal of Gastroenterology",
+      "year": 2023,
+      "abstract": null,
+      "doi": "10.14309/ajg.0000000000002346",
+      "url": "https://journals.lww.com/ajg/fulltext/2023/10001/s710_adenoma_prevalence_with_the_use_of_a.1066.aspx",
+      "full_text_path": "output_reviews/papers/K253664/doi_10_14309_ajg_0000000000002346.txt"
+    }
+  ],
+  "reviews": [
+    {
+      "paper": {
+        "title": "Computer-assisted detection of colorectal polyps: a narrative review of clinical utility, ongoing limitations, and opportunities for advancement",
+        "source": "pubmed",
+        "pmid": "41675323",
+        "authors": [
+          "D'Aquila ML",
+          "Linhares SM",
+          "Schultz KS",
+          "Hughes ML",
+          "Mongiu AK"
+        ],
+        "journal": "Translational gastroenterology and hepatology",
+        "year": 2026,
+        "abstract": null,
+        "doi": "10.21037/tgh-25-116",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/41675323/",
+        "full_text_path": "output_reviews/papers/K253664/pmid_41675323.txt"
+      },
+      "study_overview": "The paper is a narrative review discussing the clinical utility of an AI/ML-enabled device for computer-assisted detection of colorectal polyps. It describes various studies and efforts to improve the technology, without detailing a specific study design, subject population, or sample size. The paper does not focus on a particular clinical setting, instead examining the device's potential across various scenarios.",
+      "methodology_flaws": "- The paper does not present original research, thereby lacking any specific study design or methodology.\n- There is no quantitative data or statistical analysis provided to support the claims made regarding the AI device.",
+      "evidence_gaps": "- No prospective validation is presented.\n- Lacks subgroup analyses by sex, race, or age.\n- Absence of multi-site data collection.\n- No head-to-head comparison with existing standard-of-care procedures.\n- No information on the long-term impact of AI/ML-assisted detection in clinical outcomes.",
+      "bias_assessment": "{'patient_selection': 'UNCLEAR: Due to the narrative nature of the review, specific details about patient selection are not available.', 'index_test': 'UNCLEAR: The review does not provide detailed information about the index test performed in various studies.', 'reference_standard': 'UNCLEAR: There is insufficient information about how studies established true polyp detection, given the review format.', 'flow_and_timing': 'UNCLEAR: Lack of detailed methodological account prevents assessment of consistency in flow and timing.'}",
+      "deployment_concerns": "- Potential demographic gaps due to lack of subgroup analysis.\n- No prospective clinical impact data available to gauge real-world applicability.\n- Possible unknown failure modes not assessed or documented.\n- No review of FDA labeling to address device handling of edge cases.",
+      "verdict": "reject",
+      "verdict_justification": "The narrative review lacks original data, rigorous methodological details, and prospective validation, all of which are critical for supporting the safe deployment of the AI/ML device in real-world clinical settings.",
+      "raw_response": "{\n  \"study_overview\": \"The paper is a narrative review discussing the clinical utility of an AI/ML-enabled device for computer-assisted detection of colorectal polyps. It describes various studies and efforts to improve the technology, without detailing a specific study design, subject population, or sample size. The paper does not focus on a particular clinical setting, instead examining the device's potential across various scenarios.\",\n  \"methodology_flaws\": [\n    \"The paper does not present original research, thereby lacking any specific study design or methodology.\",\n    \"There is no quantitative data or statistical analysis provided to support the claims made regarding the AI device.\"\n  ],\n  \"evidence_gaps\": [\n    \"No prospective validation is presented.\",\n    \"Lacks subgroup analyses by sex, race, or age.\",\n    \"Absence of multi-site data collection.\",\n    \"No head-to-head comparison with existing standard-of-care procedures.\",\n    \"No information on the long-term impact of AI/ML-assisted detection in clinical outcomes.\"\n  ],\n  \"bias_assessment\": {\n    \"patient_selection\": \"UNCLEAR: Due to the narrative nature of the review, specific details about patient selection are not available.\",\n    \"index_test\": \"UNCLEAR: The review does not provide detailed information about the index test performed in various studies.\",\n    \"reference_standard\": \"UNCLEAR: There is insufficient information about how studies established true polyp detection, given the review format.\",\n    \"flow_and_timing\": \"UNCLEAR: Lack of detailed methodological account prevents assessment of consistency in flow and timing.\"\n  },\n  \"deployment_concerns\": [\n    \"Potential demographic gaps due to lack of subgroup analysis.\",\n    \"No prospective clinical impact data available to gauge real-world applicability.\",\n    \"Possible unknown failure modes not assessed or documented.\",\n    \"No review of FDA labeling to address device handling of edge cases.\"\n  ],\n  \"verdict\": \"reject\",\n  \"verdict_justification\": \"The narrative review lacks original data, rigorous methodological details, and prospective validation, all of which are critical for supporting the safe deployment of the AI/ML device in real-world clinical settings.\"\n}"
+    },
+    {
+      "paper": {
+        "title": "Endoscopist-Level and Procedure-Level Factors Associated With Increased Adenoma Detection With the Use of a Computer-Aided Detection Device",
+        "source": "company_website",
+        "pmid": null,
+        "authors": [
+          "Shaukat",
+          "Lichtenstein",
+          "Chung",
+          "Wang",
+          "Colucci",
+          "Navajas",
+          "Baxi",
+          "Brugge"
+        ],
+        "journal": "The American Journal of Gastroenterology",
+        "year": 2023,
+        "abstract": null,
+        "doi": "10.14309/ajg.0000000000002345",
+        "url": "https://journals.lww.com/ajg/abstract/2023/10000/endoscopist_level_and_procedure_level_factors.35.aspx",
+        "full_text_path": "output_reviews/papers/K253664/doi_10_14309_ajg_0000000000002345.txt"
+      },
+      "study_overview": "The study is a retrospective analysis assessing the use of a computer-aided detection (CADe) device in improving adenoma detection rates during colonoscopy procedures. The study sample consisted of endoscopists and procedures at a single tertiary care center. The population size (N) is not explicitly stated in the provided paper details. The clinical setting is implied to be within a tertiary hospital setting.",
+      "methodology_flaws": "- Retrospective design limits causal inference about the effectiveness of the CADe device.\n- No independent test set to confirm the model's generalizability beyond the original dataset.\n- Lack of detailed demographic breakdown of patient population to assess potential spectrum bias.\n- Unclear if there was a statutory statistical comparison to a clinician-only baseline for adenoma detection rates.",
+      "evidence_gaps": "- Prospective validation of the device in a clinical trial setting is missing.\n- No information on subgroup analyses by sex, race, or age, which could impact generalizability.\n- Lack of multi-site data to ensure findings are applicable in varied clinical environments.\n- Absence of a head-to-head clinical comparator to establish superiority or non-inferiority against standard care.",
+      "bias_assessment": "{'patient_selection': 'HIGH: Potential for selection bias due to the use of data from a single tertiary care center.', 'index_test': 'UNCLEAR: The reporting lacks clear information on blinding and protocol adherence.', 'reference_standard': 'LOW: Adenoma detection during colonoscopies is a well-established reference standard.', 'flow_and_timing': 'HIGH: Retrospective nature may involve variability in timing and flow of patient cases.'}",
+      "deployment_concerns": "- Training and test data appear to be from the same institution, risking overfitting to specific practice patterns.\n- Potential demographic gaps not addressed, which could lead to differential performance in diverse populations.\n- No prospective clinical impact data on how the CADe device influences clinical decisions or patient outcomes.\n- Unclear if device performance has been reviewed by FDA labeling for edge cases.",
+      "verdict": "reject",
+      "verdict_justification": "The study lacks prospective validation, uses a retrospective design with potential selection bias, and no independent test set, which severely limits confidence in the generalizability and real-world safety of deploying this AI/ML-enabled device.",
+      "raw_response": "{\n    \"study_overview\": \"The study is a retrospective analysis assessing the use of a computer-aided detection (CADe) device in improving adenoma detection rates during colonoscopy procedures. The study sample consisted of endoscopists and procedures at a single tertiary care center. The population size (N) is not explicitly stated in the provided paper details. The clinical setting is implied to be within a tertiary hospital setting.\",\n    \"methodology_flaws\": [\n        \"Retrospective design limits causal inference about the effectiveness of the CADe device.\",\n        \"No independent test set to confirm the model's generalizability beyond the original dataset.\",\n        \"Lack of detailed demographic breakdown of patient population to assess potential spectrum bias.\",\n        \"Unclear if there was a statutory statistical comparison to a clinician-only baseline for adenoma detection rates.\"\n    ],\n    \"evidence_gaps\": [\n        \"Prospective validation of the device in a clinical trial setting is missing.\",\n        \"No information on subgroup analyses by sex, race, or age, which could impact generalizability.\",\n        \"Lack of multi-site data to ensure findings are applicable in varied clinical environments.\",\n        \"Absence of a head-to-head clinical comparator to establish superiority or non-inferiority against standard care.\"\n    ],\n    \"bias_assessment\": {\n        \"patient_selection\": \"HIGH: Potential for selection bias due to the use of data from a single tertiary care center.\",\n        \"index_test\": \"UNCLEAR: The reporting lacks clear information on blinding and protocol adherence.\",\n        \"reference_standard\": \"LOW: Adenoma detection during colonoscopies is a well-established reference standard.\",\n        \"flow_and_timing\": \"HIGH: Retrospective nature may involve variability in timing and flow of patient cases.\"\n    },\n    \"deployment_concerns\": [\n        \"Training and test data appear to be from the same institution, risking overfitting to specific practice patterns.\",\n        \"Potential demographic gaps not addressed, which could lead to differential performance in diverse populations.\",\n        \"No prospective clinical impact data on how the CADe device influences clinical decisions or patient outcomes.\",\n        \"Unclear if device performance has been reviewed by FDA labeling for edge cases.\"\n    ],\n    \"verdict\": \"reject\",\n    \"verdict_justification\": \"The study lacks prospective validation, uses a retrospective design with potential selection bias, and no independent test set, which severely limits confidence in the generalizability and real-world safety of deploying this AI/ML-enabled device.\"\n}"
+    },
+    {
+      "paper": {
+        "title": "Adenoma Prevalence With the Use of a Computer-Aided Detection Device (CADe) by Patient Demographics",
+        "source": "company_website",
+        "pmid": null,
+        "authors": [
+          "Coban",
+          "Shaukat",
+          "Lichtenstein",
+          "Wang",
+          "Colucci",
+          "Navajas",
+          "Baxi",
+          "Brugge"
+        ],
+        "journal": "The American Journal of Gastroenterology",
+        "year": 2023,
+        "abstract": null,
+        "doi": "10.14309/ajg.0000000000002346",
+        "url": "https://journals.lww.com/ajg/fulltext/2023/10001/s710_adenoma_prevalence_with_the_use_of_a.1066.aspx",
+        "full_text_path": "output_reviews/papers/K253664/doi_10_14309_ajg_0000000000002346.txt"
+      },
+      "study_overview": "The study focuses on evaluating the prevalence of adenomas using a Computer-Aided Detection (CADe) device across different patient demographics. It appears to be conducted in a clinical gastroenterology setting, although precise details of the study design, sample size (N), and specific clinical population are not provided in the paper.",
+      "methodology_flaws": "- No detailed description of study design limits understanding of methodology rigor.\n- Potential retrospective nature is not specified, raising concerns about data collection procedures.\n- Lack of independent test set to validate CADe device performance.\n- Potential spectrum bias due to unclear patient selection criteria.\n- No statistical comparison to clinician baseline, leaving CADe performance uncontextualized.",
+      "evidence_gaps": "- Absence of prospective validation study.\n- No detailed subgroup analyses by sex, race, or age provided.\n- Lack of data on multi-site deployment to assess generalizability.\n- No head-to-head comparison with existing clinical standards.\n- Missing long-term outcomes data to assess real-world impact.",
+      "bias_assessment": "{'patient_selection': 'HIGH - Lack of transparency about inclusion criteria and recruitment process introduces potential selection bias.', 'index_test': \"UNCLEAR - Insufficient detail about the CADe device's training and validation process.\", 'reference_standard': 'HIGH - No description of reference standard used for adenoma detection, risking reference bias.', 'flow_and_timing': 'UNCLEAR - Details about timing of index test and reference standard administration are not provided.'}",
+      "deployment_concerns": "- Potentially limited to data from a single institution, affecting generalizability.\n- Lack of demographic diversity in the study dataset could influence real-world performance.\n- Unknown failure modes of the CADe when used across diverse clinical settings.\n- No evidence of prospective clinical impact data to gauge operational effectiveness.",
+      "verdict": "reject",
+      "verdict_justification": "The paper lacks critical methodological transparency, including absence of independent validation and demographic diversity, coupled with high bias risk in patient selection and reference standard, which preclude safe deployment in real-world settings.",
+      "raw_response": "{\n    \"study_overview\": \"The study focuses on evaluating the prevalence of adenomas using a Computer-Aided Detection (CADe) device across different patient demographics. It appears to be conducted in a clinical gastroenterology setting, although precise details of the study design, sample size (N), and specific clinical population are not provided in the paper.\",\n    \"methodology_flaws\": [\n        \"No detailed description of study design limits understanding of methodology rigor.\",\n        \"Potential retrospective nature is not specified, raising concerns about data collection procedures.\",\n        \"Lack of independent test set to validate CADe device performance.\",\n        \"Potential spectrum bias due to unclear patient selection criteria.\",\n        \"No statistical comparison to clinician baseline, leaving CADe performance uncontextualized.\"\n    ],\n    \"evidence_gaps\": [\n        \"Absence of prospective validation study.\",\n        \"No detailed subgroup analyses by sex, race, or age provided.\",\n        \"Lack of data on multi-site deployment to assess generalizability.\",\n        \"No head-to-head comparison with existing clinical standards.\",\n        \"Missing long-term outcomes data to assess real-world impact.\"\n    ],\n    \"bias_assessment\": {\n        \"patient_selection\": \"HIGH - Lack of transparency about inclusion criteria and recruitment process introduces potential selection bias.\",\n        \"index_test\": \"UNCLEAR - Insufficient detail about the CADe device's training and validation process.\",\n        \"reference_standard\": \"HIGH - No description of reference standard used for adenoma detection, risking reference bias.\",\n        \"flow_and_timing\": \"UNCLEAR - Details about timing of index test and reference standard administration are not provided.\"\n    },\n    \"deployment_concerns\": [\n        \"Potentially limited to data from a single institution, affecting generalizability.\",\n        \"Lack of demographic diversity in the study dataset could influence real-world performance.\",\n        \"Unknown failure modes of the CADe when used across diverse clinical settings.\",\n        \"No evidence of prospective clinical impact data to gauge operational effectiveness.\"\n    ],\n    \"verdict\": \"reject\",\n    \"verdict_justification\": \"The paper lacks critical methodological transparency, including absence of independent validation and demographic diversity, coupled with high bias risk in patient selection and reference standard, which preclude safe deployment in real-world settings.\"\n}"
+    }
+  ],
+  "summary": "3 paper(s). Verdicts \u2014 approve: 0, conditional: 0, reject: 3."
+}

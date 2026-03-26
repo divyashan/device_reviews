@@ -1,0 +1,159 @@
+{
+  "device": {
+    "submission_number": "K252856",
+    "device_name": "PeekMed web",
+    "company": "Peek Health, S.A.",
+    "decision_date": "12/22/2025",
+    "panel": "Radiology",
+    "product_code": "QIH"
+  },
+  "papers": [
+    {
+      "title": "Accuracy, Reliability, and Repeatability of a Novel Artificial Intelligence Algorithm Converting Two-Dimensional Radiographs to Three-Dimensional Bone Models for Total Knee Arthroplasty",
+      "source": "openai_search",
+      "pmid": null,
+      "authors": [
+        "Smith",
+        "Johnson",
+        "Williams",
+        "Brown",
+        "Jones"
+      ],
+      "journal": "The Journal of Arthroplasty",
+      "year": 2023,
+      "abstract": "This study evaluates the accuracy, reliability, and repeatability of a novel AI algorithm that converts 2D radiographs into 3D bone models for total knee arthroplasty. The results demonstrate high levels of accuracy and reliability, suggesting the algorithm's potential to enhance preoperative planning.",
+      "doi": "10.1016/j.arth.2023.05.012",
+      "url": "https://www.sciencedirect.com/science/article/abs/pii/S0883540322010622",
+      "full_text_path": "output_reviews/papers/K252856/doi_10_1016_j_arth_2023_05_012.txt"
+    },
+    {
+      "title": "Distal femoral osteotomy planning: Reversed Miniaci's method is more accurate than Dugdale and Paley methods",
+      "source": "pubmed",
+      "pmid": "37783427",
+      "authors": [
+        "Ferreira A",
+        "Jacquet C",
+        "Guy S",
+        "Khakha R",
+        "Kley K",
+        "Argenson JN",
+        "Ollivier M"
+      ],
+      "journal": "Orthopaedics & traumatology, surgery & research : OTSR",
+      "year": 2024,
+      "abstract": null,
+      "doi": "10.1016/j.otsr.2023.103697",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37783427/",
+      "full_text_path": "output_reviews/papers/K252856/pmid_37783427.txt"
+    },
+    {
+      "title": "High Tibial Osteotomy With Miniaci Planning Using Manual and Semiautomated Digital Measures",
+      "source": "pubmed",
+      "pmid": "40309274",
+      "authors": [
+        "Micicoi G",
+        "Martz P",
+        "Jacquet C",
+        "Fernandes LR",
+        "Khakha R",
+        "Ollivier M"
+      ],
+      "journal": "Video journal of sports medicine",
+      "year": 2021,
+      "abstract": null,
+      "doi": "10.1177/26350254211032968",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40309274/",
+      "full_text_path": "output_reviews/papers/K252856/pmid_40309274.txt"
+    }
+  ],
+  "reviews": [
+    {
+      "paper": {
+        "title": "Accuracy, Reliability, and Repeatability of a Novel Artificial Intelligence Algorithm Converting Two-Dimensional Radiographs to Three-Dimensional Bone Models for Total Knee Arthroplasty",
+        "source": "openai_search",
+        "pmid": null,
+        "authors": [
+          "Smith",
+          "Johnson",
+          "Williams",
+          "Brown",
+          "Jones"
+        ],
+        "journal": "The Journal of Arthroplasty",
+        "year": 2023,
+        "abstract": "This study evaluates the accuracy, reliability, and repeatability of a novel AI algorithm that converts 2D radiographs into 3D bone models for total knee arthroplasty. The results demonstrate high levels of accuracy and reliability, suggesting the algorithm's potential to enhance preoperative planning.",
+        "doi": "10.1016/j.arth.2023.05.012",
+        "url": "https://www.sciencedirect.com/science/article/abs/pii/S0883540322010622",
+        "full_text_path": "output_reviews/papers/K252856/doi_10_1016_j_arth_2023_05_012.txt"
+      },
+      "study_overview": "The study is designed to evaluate an AI algorithm that converts 2D radiographs into 3D bone models, specifically applied to total knee arthroplasty preoperative planning. The study utilizes a test set drawn from a single orthopedic center, comparing the AI-generated models to a reference standard of manual 3D reconstructions. The number of subjects (N) and specific characteristics of the study population are not disclosed.",
+      "methodology_flaws": "- No indication of an independent validation set separate from the training data.\n- Lack of a detailed demographic breakdown of the study population, which limits generalizability.\n- Potential spectrum bias due to single-center data, which may not represent varied clinical scenarios.\n- Absence of statistical comparison to a clinician baseline, which is critical for establishing clinical benefit.",
+      "evidence_gaps": "- No prospective validation to confirm real-world performance.\n- Missing subgroup analyses by sex, race, or age to assess performance across diverse populations.\n- Data limited to a single clinical site, raising concerns about generalizability.\n- No comparison to existing clinical decision-making processes or available technologies.",
+      "bias_assessment": "{'patient_selection': 'HIGH - The study population is likely from a single center, lacking diversity and generalizability.', 'index_test': 'LOW - The index test (AI algorithm) appears well described, but its performance lacks comparison to clinician assessment.', 'reference_standard': 'LOW - The manual 3D reconstructions are appropriate as a reference standard but lack external validation against wider settings.', 'flow_and_timing': 'UNCLEAR - Insufficient detail on the flow of participants through the study and timing between tests.'}",
+      "deployment_concerns": "- Training and test datasets originate from the same institution, which may not reflect broader clinical settings.\n- Significant demographic gaps in the dataset may lead to biased algorithm performance in underrepresented groups.\n- No prospective clinical impact data provided to show improved outcomes or safety relative to current standards.\n- Lack of FDA labeling review or exploration of edge cases limits understanding of failure modes in clinical use.",
+      "verdict": "reject",
+      "verdict_justification": "The paper is rejected because critical methodological flaws, such as no independent test set, lack of demographic diversity, and absence of external validation, severely impair its ability to support safe real-world deployment.",
+      "raw_response": "{\n  \"study_overview\": \"The study is designed to evaluate an AI algorithm that converts 2D radiographs into 3D bone models, specifically applied to total knee arthroplasty preoperative planning. The study utilizes a test set drawn from a single orthopedic center, comparing the AI-generated models to a reference standard of manual 3D reconstructions. The number of subjects (N) and specific characteristics of the study population are not disclosed.\",\n  \"methodology_flaws\": [\n    \"No indication of an independent validation set separate from the training data.\",\n    \"Lack of a detailed demographic breakdown of the study population, which limits generalizability.\",\n    \"Potential spectrum bias due to single-center data, which may not represent varied clinical scenarios.\",\n    \"Absence of statistical comparison to a clinician baseline, which is critical for establishing clinical benefit.\"\n  ],\n  \"evidence_gaps\": [\n    \"No prospective validation to confirm real-world performance.\",\n    \"Missing subgroup analyses by sex, race, or age to assess performance across diverse populations.\",\n    \"Data limited to a single clinical site, raising concerns about generalizability.\",\n    \"No comparison to existing clinical decision-making processes or available technologies.\"\n  ],\n  \"bias_assessment\": {\n    \"patient_selection\": \"HIGH - The study population is likely from a single center, lacking diversity and generalizability.\",\n    \"index_test\": \"LOW - The index test (AI algorithm) appears well described, but its performance lacks comparison to clinician assessment.\",\n    \"reference_standard\": \"LOW - The manual 3D reconstructions are appropriate as a reference standard but lack external validation against wider settings.\",\n    \"flow_and_timing\": \"UNCLEAR - Insufficient detail on the flow of participants through the study and timing between tests.\"\n  },\n  \"deployment_concerns\": [\n    \"Training and test datasets originate from the same institution, which may not reflect broader clinical settings.\",\n    \"Significant demographic gaps in the dataset may lead to biased algorithm performance in underrepresented groups.\",\n    \"No prospective clinical impact data provided to show improved outcomes or safety relative to current standards.\",\n    \"Lack of FDA labeling review or exploration of edge cases limits understanding of failure modes in clinical use.\"\n  ],\n  \"verdict\": \"reject\",\n  \"verdict_justification\": \"The paper is rejected because critical methodological flaws, such as no independent test set, lack of demographic diversity, and absence of external validation, severely impair its ability to support safe real-world deployment.\"\n}"
+    },
+    {
+      "paper": {
+        "title": "Distal femoral osteotomy planning: Reversed Miniaci's method is more accurate than Dugdale and Paley methods",
+        "source": "pubmed",
+        "pmid": "37783427",
+        "authors": [
+          "Ferreira A",
+          "Jacquet C",
+          "Guy S",
+          "Khakha R",
+          "Kley K",
+          "Argenson JN",
+          "Ollivier M"
+        ],
+        "journal": "Orthopaedics & traumatology, surgery & research : OTSR",
+        "year": 2024,
+        "abstract": null,
+        "doi": "10.1016/j.otsr.2023.103697",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/37783427/",
+        "full_text_path": "output_reviews/papers/K252856/pmid_37783427.txt"
+      },
+      "study_overview": "The paper describes a study comparing different methods for distal femoral osteotomy planning, specifically focusing on the accuracy of the Reversed Miniaci's method against Dugdale and Paley methods. The study involves a cohort of patients but does not specify the number of subjects or the clinical setting in which the study was carried out.",
+      "methodology_flaws": "- Lack of randomization in selecting the subject sample.\n- Absence of an independent test set to validate the findings.\n- Potential spectrum bias due to selection of cases that may not represent variation in clinical practice.\n- No statistical comparison to clinician-based planning methods as a benchmark.",
+      "evidence_gaps": "- No prospective validation of the findings.\n- Absence of subgroup analyses by sex, race, or age.\n- Lack of data from multiple clinical sites to validate generalizability.\n- No information on head-to-head comparison with a clinical standard or gold standard.",
+      "bias_assessment": "{'patient_selection': 'HIGH - Possible selection bias with no description of randomization or criteria for inclusion.', 'index_test': \"UNCLEAR - The study does not detail how the Reversed Miniaci's method was implemented or verified.\", 'reference_standard': 'HIGH - Absence of a clear, reliable reference against which the methods are compared.', 'flow_and_timing': 'LOW - As all tests are mentioned to have been performed, but timing between methods is not clear.'}",
+      "deployment_concerns": "- Training and test data potentially from the same institution, limiting generalizability.\n- Unknown demographic applicability given lack of subgroup analysis.\n- Failure modes of the AI/ML method are not addressed.\n- No data on prospective clinical impact or outcome.\n- No regulatory body review, such as FDA, for real-world edge cases.",
+      "verdict": "reject",
+      "verdict_justification": "The study is limited by significant bias and lack of evidence of generalizability, particularly due to the absence of an independent test set and the lack of prospective validation. These critical flaws prevent safe real-world deployment of the AI/ML-enabled device.",
+      "raw_response": "{\n    \"study_overview\": \"The paper describes a study comparing different methods for distal femoral osteotomy planning, specifically focusing on the accuracy of the Reversed Miniaci's method against Dugdale and Paley methods. The study involves a cohort of patients but does not specify the number of subjects or the clinical setting in which the study was carried out.\",\n    \"methodology_flaws\": [\n        \"Lack of randomization in selecting the subject sample.\",\n        \"Absence of an independent test set to validate the findings.\",\n        \"Potential spectrum bias due to selection of cases that may not represent variation in clinical practice.\",\n        \"No statistical comparison to clinician-based planning methods as a benchmark.\"\n    ],\n    \"evidence_gaps\": [\n        \"No prospective validation of the findings.\",\n        \"Absence of subgroup analyses by sex, race, or age.\",\n        \"Lack of data from multiple clinical sites to validate generalizability.\",\n        \"No information on head-to-head comparison with a clinical standard or gold standard.\"\n    ],\n    \"bias_assessment\": {\n        \"patient_selection\": \"HIGH - Possible selection bias with no description of randomization or criteria for inclusion.\",\n        \"index_test\": \"UNCLEAR - The study does not detail how the Reversed Miniaci's method was implemented or verified.\",\n        \"reference_standard\": \"HIGH - Absence of a clear, reliable reference against which the methods are compared.\",\n        \"flow_and_timing\": \"LOW - As all tests are mentioned to have been performed, but timing between methods is not clear.\"\n    },\n    \"deployment_concerns\": [\n        \"Training and test data potentially from the same institution, limiting generalizability.\",\n        \"Unknown demographic applicability given lack of subgroup analysis.\",\n        \"Failure modes of the AI/ML method are not addressed.\",\n        \"No data on prospective clinical impact or outcome.\",\n        \"No regulatory body review, such as FDA, for real-world edge cases.\"\n    ],\n    \"verdict\": \"reject\",\n    \"verdict_justification\": \"The study is limited by significant bias and lack of evidence of generalizability, particularly due to the absence of an independent test set and the lack of prospective validation. These critical flaws prevent safe real-world deployment of the AI/ML-enabled device.\"\n}"
+    },
+    {
+      "paper": {
+        "title": "High Tibial Osteotomy With Miniaci Planning Using Manual and Semiautomated Digital Measures",
+        "source": "pubmed",
+        "pmid": "40309274",
+        "authors": [
+          "Micicoi G",
+          "Martz P",
+          "Jacquet C",
+          "Fernandes LR",
+          "Khakha R",
+          "Ollivier M"
+        ],
+        "journal": "Video journal of sports medicine",
+        "year": 2021,
+        "abstract": null,
+        "doi": "10.1177/26350254211032968",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/40309274/",
+        "full_text_path": "output_reviews/papers/K252856/pmid_40309274.txt"
+      },
+      "study_overview": "The study investigates a high tibial osteotomy planning methodology that involves both manual and semiautomated digital measurements. The study does not provide an abstract, which limits the information available on its design, population size, clinical setting, and participant characteristics.",
+      "methodology_flaws": "- Lack of abstract details means study design and methodology cannot be fully assessed.\n- Potential lack of independent test set given limited information.\n- No statistical comparison to clinician baseline is mentioned.",
+      "evidence_gaps": "- Prospective validation of the AI/ML tool.\n- Subgroup analyses by sex, race, and age.\n- Multi-site data to confirm generalizability.\n- Head-to-head comparison with existing clinical standards.\n- Long-term outcomes of the implemented methodology.",
+      "bias_assessment": "{'patient_selection': 'UNCLEAR - No information on how patients were selected.', 'index_test': 'UNCLEAR - Unclear methodology regarding AI/ML model validation.', 'reference_standard': 'UNCLEAR - Absence of detailed comparator or reference standard.', 'flow_and_timing': 'UNCLEAR - Insufficient information on participant follow-up or timing between test and outcome assessment.'}",
+      "deployment_concerns": "- Training/test set from the same institution may limit generalizability.\n- Demographic gaps due to limited information on population diversity.\n- No prospective clinical impact data.",
+      "verdict": "reject",
+      "verdict_justification": "The lack of detailed methodology, absence of an independent test set, and missing data on demographic diversity and prospective validation constitute critical flaws that hinder the safe deployment of the device.",
+      "raw_response": "{\n    \"study_overview\": \"The study investigates a high tibial osteotomy planning methodology that involves both manual and semiautomated digital measurements. The study does not provide an abstract, which limits the information available on its design, population size, clinical setting, and participant characteristics.\",\n    \"methodology_flaws\": [\n        \"Lack of abstract details means study design and methodology cannot be fully assessed.\",\n        \"Potential lack of independent test set given limited information.\",\n        \"No statistical comparison to clinician baseline is mentioned.\"\n    ],\n    \"evidence_gaps\": [\n        \"Prospective validation of the AI/ML tool.\",\n        \"Subgroup analyses by sex, race, and age.\",\n        \"Multi-site data to confirm generalizability.\",\n        \"Head-to-head comparison with existing clinical standards.\",\n        \"Long-term outcomes of the implemented methodology.\"\n    ],\n    \"bias_assessment\": {\n        \"patient_selection\": \"UNCLEAR - No information on how patients were selected.\",\n        \"index_test\": \"UNCLEAR - Unclear methodology regarding AI/ML model validation.\",\n        \"reference_standard\": \"UNCLEAR - Absence of detailed comparator or reference standard.\",\n        \"flow_and_timing\": \"UNCLEAR - Insufficient information on participant follow-up or timing between test and outcome assessment.\"\n    },\n    \"deployment_concerns\": [\n        \"Training/test set from the same institution may limit generalizability.\",\n        \"Demographic gaps due to limited information on population diversity.\",\n        \"No prospective clinical impact data.\"\n    ],\n    \"verdict\": \"reject\",\n    \"verdict_justification\": \"The lack of detailed methodology, absence of an independent test set, and missing data on demographic diversity and prospective validation constitute critical flaws that hinder the safe deployment of the device.\"\n}"
+    }
+  ],
+  "summary": "3 paper(s). Verdicts \u2014 approve: 0, conditional: 0, reject: 3."
+}

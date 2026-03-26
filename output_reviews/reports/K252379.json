@@ -1,0 +1,73 @@
+{
+  "device": {
+    "submission_number": "K252379",
+    "device_name": "AIR Recon DL",
+    "company": "Ge Medical Systems, LLC",
+    "decision_date": "12/23/2025",
+    "panel": "Radiology",
+    "product_code": "LNH"
+  },
+  "papers": [
+    {
+      "title": "Impact of AIR\u2122 Recon DL on magnetic resonance imaging-based quantitative brain structure measurements",
+      "source": "pubmed",
+      "pmid": "41767425",
+      "authors": [
+        "Hu N",
+        "Cao P",
+        "Feng S",
+        "Cai W",
+        "Wei H",
+        "Lin X",
+        "Li P",
+        "Deng Y",
+        "Yuan K",
+        "Fan T",
+        "Zhang Y"
+      ],
+      "journal": "Psychoradiology",
+      "year": 2026,
+      "abstract": null,
+      "doi": "10.1093/psyrad/kkaf036",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41767425/",
+      "full_text_path": "output_reviews/papers/K252379/pmid_41767425.txt"
+    }
+  ],
+  "reviews": [
+    {
+      "paper": {
+        "title": "Impact of AIR\u2122 Recon DL on magnetic resonance imaging-based quantitative brain structure measurements",
+        "source": "pubmed",
+        "pmid": "41767425",
+        "authors": [
+          "Hu N",
+          "Cao P",
+          "Feng S",
+          "Cai W",
+          "Wei H",
+          "Lin X",
+          "Li P",
+          "Deng Y",
+          "Yuan K",
+          "Fan T",
+          "Zhang Y"
+        ],
+        "journal": "Psychoradiology",
+        "year": 2026,
+        "abstract": null,
+        "doi": "10.1093/psyrad/kkaf036",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/41767425/",
+        "full_text_path": "output_reviews/papers/K252379/pmid_41767425.txt"
+      },
+      "study_overview": "The study evaluates the impact of the AIR\u2122 Recon DL AI/ML-enabled device on MRI-based brain structure measurements. It appears to involve a sample of participants undergoing MRI for structural brain assessment, conducted in a single clinical setting. The exact number of participants and detailed characteristics of the population are not provided.",
+      "methodology_flaws": "- No clear indication of whether the study was retrospective or prospective.\n- The sample size (N) is not specified, raising concerns about statistical power.\n- Potential selection bias due to lack of detail on participant recruitment and study setting.\n- The study appears to lack independent test set validation, which is essential for assessing generalizability.\n- Absence of a statistical comparison to clinician or existing non-AI baseline methods.",
+      "evidence_gaps": "- Lack of prospective validation data.\n- No subgroup analyses by important demographic factors like sex, race, or age.\n- Missing multi-site data to demonstrate generalizability across different clinical settings.\n- No head-to-head comparison with standard clinical practices or devices.\n- Absence of data on long-term clinical outcomes or impacts related to the AI/ML device deployment.",
+      "bias_assessment": "{'patient_selection': 'HIGH - Recruitment process and inclusion/exclusion criteria are not detailed, which raises concerns about representativeness.', 'index_test': 'UNCLEAR - No information on how the AI/ML model was trained and whether it was validated on an independent test set.', 'reference_standard': 'LOW - The MRI is a commonly accepted standard for brain structure measurements, assuming proper protocol adherence.', 'flow_and_timing': 'UNCLEAR - It is not evident if all patients underwent the same testing procedures in a consistent time frame.'}",
+      "deployment_concerns": "- Possible training and test set overlap due to single-site study, affecting generalizability.\n- Demographic gaps if diverse population data is unavailable.\n- Unknown failure modes due to lack of described edge case handling or robust testing.\n- No prospective clinical impact data demonstrating how the device affects patient outcomes in real-world settings.\n- No evidence of FDA review focusing on edge cases or potential adverse impacts.",
+      "verdict": "reject",
+      "verdict_justification": "The study lacks key methodological details, such as participant recruitment, sample size, and independent validation, which are critical for assessing the safety and efficacy of the AIR\u2122 Recon DL device. Without these, safe real-world deployment cannot be justified.",
+      "raw_response": "{\n    \"study_overview\": \"The study evaluates the impact of the AIR\u2122 Recon DL AI/ML-enabled device on MRI-based brain structure measurements. It appears to involve a sample of participants undergoing MRI for structural brain assessment, conducted in a single clinical setting. The exact number of participants and detailed characteristics of the population are not provided.\",\n    \"methodology_flaws\": [\n        \"No clear indication of whether the study was retrospective or prospective.\",\n        \"The sample size (N) is not specified, raising concerns about statistical power.\",\n        \"Potential selection bias due to lack of detail on participant recruitment and study setting.\",\n        \"The study appears to lack independent test set validation, which is essential for assessing generalizability.\",\n        \"Absence of a statistical comparison to clinician or existing non-AI baseline methods.\"\n    ],\n    \"evidence_gaps\": [\n        \"Lack of prospective validation data.\",\n        \"No subgroup analyses by important demographic factors like sex, race, or age.\",\n        \"Missing multi-site data to demonstrate generalizability across different clinical settings.\",\n        \"No head-to-head comparison with standard clinical practices or devices.\",\n        \"Absence of data on long-term clinical outcomes or impacts related to the AI/ML device deployment.\"\n    ],\n    \"bias_assessment\": {\n        \"patient_selection\": \"HIGH - Recruitment process and inclusion/exclusion criteria are not detailed, which raises concerns about representativeness.\",\n        \"index_test\": \"UNCLEAR - No information on how the AI/ML model was trained and whether it was validated on an independent test set.\",\n        \"reference_standard\": \"LOW - The MRI is a commonly accepted standard for brain structure measurements, assuming proper protocol adherence.\",\n        \"flow_and_timing\": \"UNCLEAR - It is not evident if all patients underwent the same testing procedures in a consistent time frame.\"\n    },\n    \"deployment_concerns\": [\n        \"Possible training and test set overlap due to single-site study, affecting generalizability.\",\n        \"Demographic gaps if diverse population data is unavailable.\",\n        \"Unknown failure modes due to lack of described edge case handling or robust testing.\",\n        \"No prospective clinical impact data demonstrating how the device affects patient outcomes in real-world settings.\",\n        \"No evidence of FDA review focusing on edge cases or potential adverse impacts.\"\n    ],\n    \"verdict\": \"reject\",\n    \"verdict_justification\": \"The study lacks key methodological details, such as participant recruitment, sample size, and independent validation, which are critical for assessing the safety and efficacy of the AIR\u2122 Recon DL device. Without these, safe real-world deployment cannot be justified.\"\n}"
+    }
+  ],
+  "summary": "1 paper(s). Verdicts \u2014 approve: 0, conditional: 0, reject: 1."
+}

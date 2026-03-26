@@ -1,0 +1,10 @@
+Title: Real-world performance evaluation of commercial autocontouring software for head and neck cancer radiotherapy
+Authors: Young T, Butterworth V, Misson S, Adjogatse D, Kong A, Petkar I, Reis Ferreira M, Lei M, King A, Guerrero Urbano T
+Journal: The British journal of radiology
+Year: 2025
+PMID: 40627370
+DOI: 10.1093/bjr/tqaf098
+URL: https://pubmed.ncbi.nlm.nih.gov/40627370/
+
+Abstract:
+(No abstract available)

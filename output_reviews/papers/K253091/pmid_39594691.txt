@@ -1,0 +1,10 @@
+Title: Quantitative Evaluation of a Fully Automated Planning Solution for Prostate-Only and Whole-Pelvic Radiotherapy
+Authors: Prunaretty, Ungun, Vauclin, Costea, Bus, Paragios, Fenoglietto
+Journal: Cancers (Basel)
+Year: 2024
+PMID: 39594691
+DOI: 10.3390/cancers16223735
+URL: https://pubmed.ncbi.nlm.nih.gov/39594691/
+
+Abstract:
+This study evaluates an end-to-end pipeline for normo-fractionated prostate-only and whole-pelvic cancer treatments that requires minimal human input and generates a machine-deliverable plan as an output. The pipeline includes dose prediction by a deep learning model and direct aperture VMAT plan optimization. The model was trained on 238 cases and validated on 86 cases.
